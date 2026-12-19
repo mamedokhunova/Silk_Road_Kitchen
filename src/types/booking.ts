@@ -18,6 +18,11 @@ export type BookingDraft = {
   preOrder?: PreOrder;
 };
 
+export type Booking = BookingDraft & {
+  status: 'confirmed';
+  confirmationNumber: string;
+};
+
 export type OrderItem = {
   menuItemId: string;
   quantity: number;
