@@ -49,11 +49,11 @@ user has approved them.
 - [x] Ensure a booking without a pre-order can also be confirmed and saved.
 
 ## Phase 6 — My Bookings
-- [ ] Read current-session bookings from React state and show their date,
+- [x] Read current-session bookings from React state and show their date,
       time, guest count, and confirmation number.
-- [ ] Show the associated pre-order dishes and quantities when present.
-- [ ] Show a clear empty state when there are no saved bookings.
-- [ ] Open a booking to review its details.
+- [x] Show the associated pre-order dishes and quantities when present.
+- [x] Show a clear empty state when there are no saved bookings.
+- [x] Open a booking to review its details.
 
 ## Later phases — Restaurant connection and other features
 - Persistent local storage so bookings survive an app restart.
