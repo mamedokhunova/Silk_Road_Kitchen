@@ -40,13 +40,13 @@ user has approved them.
 - [x] Let the guest skip pre-order when it is available.
 
 ## Phase 5 — Confirmation
-- [ ] Show a booking summary with date, time, guest count, and any pre-ordered
+- [x] Show a booking summary with date, time, guest count, and any pre-ordered
       dishes and quantities.
-- [ ] Confirm the booking, assign a unique confirmation number, and keep the
+- [x] Confirm the booking, assign a unique confirmation number, and keep the
       booking in React state for the current app session.
-- [ ] Show the confirmation number and booking details on the confirmation
+- [x] Show the confirmation number and booking details on the confirmation
       screen.
-- [ ] Ensure a booking without a pre-order can also be confirmed and saved.
+- [x] Ensure a booking without a pre-order can also be confirmed and saved.
 
 ## Phase 6 — My Bookings
 - [ ] Read current-session bookings from React state and show their date,
