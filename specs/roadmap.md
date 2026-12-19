@@ -31,13 +31,13 @@ user has approved them.
 - [x] Allow the guest to continue with an available time and guest count.
 
 ## Phase 4 — Pre-order
-- [ ] Show menu items that can be added to the booking as pre-orders.
-- [ ] Let the guest select dishes and quantities; show each dish, quantity,
+- [x] Show menu items that can be added to the booking as pre-orders.
+- [x] Let the guest select dishes and quantities; show each dish, quantity,
       and the order total using `PreOrder` and `OrderItem` data.
-- [ ] Allow pre-order only when the booking is at least two hours away.
-- [ ] Within two hours of the booking, disable or omit pre-order and let the
+- [x] Allow pre-order only when the booking is at least two hours away.
+- [x] Within two hours of the booking, disable or omit pre-order and let the
       guest continue with the table booking without food orders.
-- [ ] Let the guest skip pre-order when it is available.
+- [x] Let the guest skip pre-order when it is available.
 
 ## Phase 5 — Confirmation
 - [ ] Show a booking summary with date, time, guest count, and any pre-ordered

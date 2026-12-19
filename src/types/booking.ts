@@ -15,4 +15,18 @@ export type BookingDraft = {
   guests: number;
   customer: Customer;
   table: RestaurantTable;
+  preOrder?: PreOrder;
+};
+
+export type OrderItem = {
+  menuItemId: string;
+  quantity: number;
+  subtotal: number;
+};
+
+export type PreOrder = {
+  id: string;
+  total: number;
+  startCookingTime: string;
+  items: OrderItem[];
 };
