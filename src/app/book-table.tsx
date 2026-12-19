@@ -21,7 +21,7 @@ type DateOption = {
 function getDateOptions(): DateOption[] {
   return Array.from({ length: 5 }, (_, index) => {
     const date = new Date();
-    date.setDate(date.getDate() + index + 1);
+    date.setDate(date.getDate() + index);
     const value = `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
     return {
       value,
@@ -45,6 +45,11 @@ export default function BookTableScreen() {
   const [phone, setPhone] = useState('');
   const [choice, setChoice] = useState<SlotChoice | null>(null);
   const [message, setMessage] = useState('');
+  const today = dates[0].value;
+  const visibleTimes = bookingTimes.filter((time) => {
+    if (date !== today) return true;
+    return new Date(`${date}T${time}:00`).getTime() > Date.now();
+  });
 
   function checkTime(time: string, isAlternative = false) {
     const table = findFreeTable(time, guests);
@@ -164,7 +169,7 @@ export default function BookTableScreen() {
 
         <Text style={styles.label}>Available times</Text>
         <View style={styles.timeGrid}>
-          {bookingTimes.map((time) => {
+          {visibleTimes.map((time) => {
             const available = Boolean(findFreeTable(time, guests));
             const selected = choice?.time === time;
             return (
@@ -186,6 +191,10 @@ export default function BookTableScreen() {
             );
           })}
         </View>
+
+        {visibleTimes.length === 0 ? (
+          <Text style={styles.noTimes}>No times remain today. Please choose another date.</Text>
+        ) : null}
 
         {message ? (
           <View accessibilityLiveRegion="polite" style={styles.messageCard}>
@@ -412,6 +421,11 @@ const styles = StyleSheet.create({
     color: '#35231C',
     fontSize: 16,
     lineHeight: 23,
+  },
+  noTimes: {
+    color: '#604A3E',
+    fontSize: 15,
+    lineHeight: 22,
   },
   alternativeButton: {
     minHeight: 56,

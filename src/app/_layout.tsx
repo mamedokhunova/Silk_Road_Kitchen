@@ -9,6 +9,7 @@ export default function RootLayout() {
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="book-table" />
         <Stack.Screen name="pre-order" />
+        <Stack.Screen name="booking-confirmed" />
       </Stack>
     </BookingProvider>
   );
