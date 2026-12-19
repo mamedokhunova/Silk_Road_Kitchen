@@ -23,12 +23,12 @@ user has approved them.
 - [x] Let the guest proceed from a dish to the table booking flow.
 
 ## Phase 3 — Book a table and check availability
-- [ ] Add the booking form for date, time, and guest count, following the
+- [x] Add the booking form for date, time, and guest count, following the
       booking wireframe and `Booking` and `Table` classes.
-- [ ] Check the selected time against sample table availability.
-- [ ] If a table is free, show the requested time as available.
-- [ ] If none is free, suggest another available time slot.
-- [ ] Allow the guest to continue with an available time and guest count.
+- [x] Check the selected time against sample table availability.
+- [x] If a table is free, show the requested time as available.
+- [x] If none is free, suggest another available time slot.
+- [x] Allow the guest to continue with an available time and guest count.
 
 ## Phase 4 — Pre-order
 - [ ] Show menu items that can be added to the booking as pre-orders.
