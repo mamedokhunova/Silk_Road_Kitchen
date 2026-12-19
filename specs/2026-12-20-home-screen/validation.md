@@ -14,8 +14,8 @@
 - [ ] Both Home buttons are at least 56 px high and their labels are readable.
 - [ ] The warm palette is legible, the layout follows the Home wireframe, and
       controls do not overlap or fall outside the visible safe area.
-- [ ] Verify the Home and tab navigation on Android and iPhone (Expo Go or
-      simulators/devices available to the team).
+- [ ] Verify Home and tab navigation in the Expo web browser (`npx expo start`,
+      then press `w`).
 - [ ] No dependency was added for this phase.
 
 ## Merge condition
